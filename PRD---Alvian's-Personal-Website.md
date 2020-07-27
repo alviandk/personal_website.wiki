@@ -17,3 +17,9 @@ Fitur Blog sama dengan fitur blog pada umumnya. Berisi tulisan-tulisan yang saya
 
 ## Showcase
 Fitur Showcase berisi tentang project portfolio yang bersifat eksperimental maupun eksplore untuk menunjukkan kemampuan saya dalam membuat sesuatu. Project portfolio yang saya kerjakan akan bersifat variatif dan terdapat demo berupa video serta link yang dapat dikunjungi untuk melihat langsung. Terdapat juga link ke repo github apabila ingin melihat source code secara langsung.
+
+# Technical Requirement
+* Bahasa Pemrograman: Python
+* Web Framework: Django
+* Platform: Web Browser
+
